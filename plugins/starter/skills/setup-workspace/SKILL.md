@@ -42,11 +42,12 @@ Set up a beginner's workspace in about 10 minutes. Explain each step in one plai
 
 Right after step 1 is answered, launch these two with the Agent tool, in the background and on a cheaper, faster model where you can choose one. They only scout and report back; only you talk to the user, and nothing they find is written until the user confirms it. Keep interviewing and building while they run.
 
-1. **Slack scout:** read the user's own Slack profile and list the 10 channels and group DMs where they were most active in the last 30 days, with a one-line guess per channel. DMs as a count and the other person's role, no names. No message content.
+1. **Slack scout:** read the user's own Slack profile and list the 10 channels and group DMs where they were most active in the last 30 days, with a rough activity level each. No guesses about what a channel is for: the user will say. DMs as a count and the other person's role, no names. No message content.
 2. **Drive scout:** search the user's Google Drive and Sheets for recent files that match their main job (titles, links, last modified). No file contents.
 
 When they report back:
-- Keep the Slack and Drive lists for `onboard-me`.
+- **Ask, don't guess.** Show the Slack list as names and how active the user is there, nothing else. Then ask in one message: "Which of these are your working channels for <main job>? Pick up to 2 for today, and add any channel, group chat or DM that is missing. One line on what each is for helps me." Use their answers, not your guesses, and write them to `knowledge/sources.md`. Do the same for the Drive list ("Which of these files or folders belong to this job?").
+- When the user has picked, continue straight into `onboard-me` phase 3 with those sources. Do not make them say "onboard me" again.
 - **Files on the laptop: ask, never scan by default.** Say: "Do you have files for this job on your laptop (exports, spreadsheets, documents)? You can drag them into the `inbox/` folder in the Explorer yourself. Or tell me which folder they are in and I will list the file names there, nothing else." Only if the user names a folder, list file names, sizes and dates in that one folder (never open them), and let them pick. **Copy, never move**: the originals stay where they are. Then suggest "triage the inbox".
 - Never look in any folder outside this workspace unless the user names it.
 - Practice packs from a coach: the user loads them by saying "start the simulation" and giving the path. Do not search for them.

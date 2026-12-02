@@ -22,8 +22,8 @@ Check that Slack and Google Drive tools are available. If one is missing, tell t
 
 ## Phase 2: pick sources
 
-1. List the channels and group DMs where they were most active in the last 30 days, with a one-line guess of what each is about. Do not read message content yet.
-2. Ask them to choose up to 5 sources (in a live training session, suggest 2 sources and 30 days so it finishes in a few minutes; more later): project channels, group DMs, specific DMs, and any Google Drive folder links they paste.
+1. List the channels and group DMs where they were most active in the last 30 days, with how active they are there. Do not guess what a channel is about and do not read message content yet. Read abbreviations against the companies in `AGENTS.md` (for example a channel prefix that matches a company's initials); if unsure, ask.
+2. Ask which are their working channels for this job, with one line on what each is for in their words. Let them choose up to 5 sources (in a live training session, suggest 2 sources and 30 days so it finishes in a few minutes; more later): project channels, group DMs, specific DMs, and any Google Drive folder links they paste.
 3. Write the choices to `knowledge/sources.md` (pointers only). Nothing is read before this step.
 
 ## Phase 3: read and infer
