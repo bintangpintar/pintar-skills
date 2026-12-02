@@ -17,7 +17,6 @@ Set up a beginner's workspace in about 10 minutes. Explain each step in one plai
    > 3. **Which companies do you do this work for?** List all of them if you work for more than one. I keep each company's files in its own folder so they never get mixed.
    > 4. **Which one task do you most want to stop doing by hand?** One sentence is enough, for example "matching the bank statement with the ERP every month".
    > 5. **Do you want an undo history?** (recommended: yes) Every time your rules or skills change, a snapshot is saved, so you can go back if something breaks. It stays on this laptop and is never uploaded.
-   > 6. **Did your coach send you a practice pack?** It is a folder or zip with your name on it, containing fake data shaped like your real job, for a safe practice run. If yes, tell me where it is (for example Downloads). If you are not sure, say no: you can load it later.
 
    Turn their company names into short slugs yourself (lowercase, no spaces, not a part of another slug) and show them.
 2. **Refuse cloud-synced locations.** If the path contains `OneDrive`, `iCloud`, `Mobile Documents`, `Dropbox`, `Google Drive` or `CloudStorage`, or is inside Documents or Desktop, say in one line that raw files would be copied to the cloud, and suggest the default. Do not continue until the path is safe.
@@ -45,8 +44,8 @@ Right after step 1 is answered, launch these with the Agent tool, in the backgro
 
 1. **Slack scout:** read the user's own Slack profile and list the 10 channels and group DMs where they were most active in the last 30 days, with a one-line guess per channel. DMs as a count and the other person's role, no names. No message content.
 2. **Drive scout:** search the user's Google Drive and Sheets for recent files that match their main job (titles, links, last modified). No file contents.
-3. **Laptop scout:** list files in the user's Downloads, Documents and Desktop modified in the last 90 days whose names match their main job or companies. Names, sizes and dates only. Never open them.
-4. **Seed loader:** only if they said yes to question 6 (practice pack), load it with the `start-simulation` steps 1 and 2.
+3. **Laptop scout:** list files in the user's Downloads, Documents and Desktop modified in the last 90 days whose names match their main job or companies. Names, sizes and dates only. Never open them. Also report any folder or zip in Downloads that contains a `SIMULATION.md` (a coach's practice pack).
+4. **Practice pack:** the laptop scout also looks in Downloads for a folder or zip containing `SIMULATION.md` (a practice pack from their coach). If it finds one, ask: "I found a practice pack from your coach. Load it now?" On yes, load it with the `start-simulation` steps 1 and 2. If none is found, never mention practice packs.
 
 When they report back:
 - Keep the Slack and Drive lists for `onboard-me`.
