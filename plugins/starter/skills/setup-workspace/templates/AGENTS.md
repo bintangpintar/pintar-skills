@@ -23,8 +23,8 @@ Always open this top folder in VS Code, never a subfolder: the protections live 
 
 ## Data rules (always)
 
-- Counting, totals and matching run in a small script saved in the workflow folder, never in your head. Same input, same output.
-- You cannot open files in `inbox/` or `data/*/*/input/` directly. To see a file, run a small script that prints the column names and at most 5 rows, with NIK, NPWP, phones, emails and account numbers masked to the last 4 characters.
+- Counting, totals and matching run in a small script saved in the workflow folder, never in your head. Same input, same output. Scripts return a short summary, never a full data dump into the chat.
+- You cannot open files in `inbox/` or `data/*/*/input/` directly. To see a file, run `python3 .claude/tools/peek.py <file>` (column names and 5 masked rows). To file a raw file, use `.claude/tools/move.py`. To name an output, use `.claude/tools/outpath.py` so nothing is overwritten.
 - If I drag a raw file into the chat, stop and ask me to drop it in `inbox/` instead.
 - One company per chat and per output. If I switch company, ask me to `/clear` first.
 - From Slack and Drive, store summaries and links only, never copied messages or documents. People appear only by their role in a workflow, never with notes about them as a person.

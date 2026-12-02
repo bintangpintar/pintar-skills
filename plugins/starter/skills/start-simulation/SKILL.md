@@ -15,7 +15,7 @@ A safe rehearsal on fake data before real work. Reply in the user's language.
 
 1. **Find the seed.** Ask for the folder path (or a zip to extract). Check it has `SIMULATION.md`.
 2. **Load it.** Copy the seed into the workspace, keeping its paths. Never overwrite an existing file: if one exists, show the difference and ask. Add every file to `index.md` and a line to `log.md`.
-3. **Stage the inbox.** Copy the files from `workflows/<workflow>/sample/` into `inbox/` so the user practises triage.
+3. **Stage the inbox.** Ask the user to copy the files from `workflows/<workflow>/sample/` into `inbox/` in the VS Code Explorer (Claude cannot write into `inbox/` by design), so they practise triage.
 4. **Show the scenario** from `SIMULATION.md` in 3 lines: the job, the files, what "done" means. Do not reveal the traps.
 5. **Coach through the loop**, one step at a time, waiting for the user each time:
    1. "Say: triage the inbox."

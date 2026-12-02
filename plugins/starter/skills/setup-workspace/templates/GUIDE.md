@@ -2,6 +2,8 @@
 
 Not sure what to do? Type **what's next?** and Claude tells you the next mission and the exact sentence to type.
 
+When Claude asks "allow?" to save a skill or change settings, click allow: those folders are protected on purpose.
+
 ## Day 1 (about 60 minutes)
 
 | # | Mission | Type this | Done when |
