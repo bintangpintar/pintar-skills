@@ -12,11 +12,12 @@ If the user only asked "suggest skills", skip to phase 6.
 
 ## Phase 0: connectors
 
-Check that Slack and Google Drive tools are available. If one is missing, tell them: "In claude.ai, go to Settings, Connectors, connect Slack and Google Drive, then start a new Claude Code session." Continue with whatever is connected.
+Check that Slack and Google Drive tools are available. If one is missing, tell them: "In claude.ai, go to Settings, Connectors, connect Slack and Google Drive, then start a new Claude Code session." Continue with whatever is connected. If their coach asked them to add a company connector (for example the training platform), check it is connected too: it may already hold their intake.
 
 ## Phase 1: who am I
 
 1. Read their own Slack profile (title, team) and `me/brief.md`.
+   - **Intake already on file?** If a connected company tool can return what the person already told it about their job (for example a tool named `my_reports` or `search_actions` with "my reports"), call it first. Use their saved answers to pre-fill `me/brief.md`, the charter and the first job sheet (hours, people, tools, data sources), each marked `(from intake)`, and ask only what is missing or may have changed. Never make them explain their job again.
 2. Draft the charter fields in `AGENTS.md`: role, function, entities, main job.
 3. Show the draft and ask "is this right?". Write only after yes.
 
