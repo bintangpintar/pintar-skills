@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./private/**)",
+      "Edit(./private/**)",
+      "Edit(./projects/*/input/**)",
+      "Write(./projects/*/input/**)"
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "pintar-skills": {
+      "source": {
+        "source": "github",
+        "repo": "bintangpintar/pintar-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "core@pintar-skills": true
+  }
+}

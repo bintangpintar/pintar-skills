@@ -1,0 +1,8 @@
+{
+  "name": "core",
+  "description": "Core rules every workspace needs: numbers by script, data safety, writing rules down, plus curated ECC skills.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pi Labs"
+  }
+}

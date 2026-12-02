@@ -1,0 +1,8 @@
+{
+  "name": "data-product",
+  "description": "Data requests with written metric definitions, request intake and archive search.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pi Labs"
+  }
+}

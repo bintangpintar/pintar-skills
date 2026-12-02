@@ -1,0 +1,8 @@
+{
+  "name": "engineering",
+  "description": "Weekly release crash triage, release test plans and AI QC regression tests.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pi Labs"
+  }
+}

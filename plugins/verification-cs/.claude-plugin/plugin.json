@@ -1,0 +1,8 @@
+{
+  "name": "verification-cs",
+  "description": "Employer verification pre-checks and customer-support logging for marketplaces.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pi Labs"
+  }
+}

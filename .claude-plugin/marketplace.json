@@ -1,0 +1,51 @@
+{
+  "name": "pintar-skills",
+  "owner": {
+    "name": "Pi Labs"
+  },
+  "metadata": {
+    "description": "Skills for non-engineers automating their own manual work with Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Core rules every workspace needs: numbers by script, data safety, writing rules down, plus curated ECC skills."
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "Month-end reconciliation and tax equalisation for Indonesian finance teams."
+    },
+    {
+      "name": "verification-cs",
+      "source": "./plugins/verification-cs",
+      "description": "Employer verification pre-checks and customer-support logging for marketplaces."
+    },
+    {
+      "name": "hr",
+      "source": "./plugins/hr",
+      "description": "HR operations: relocation planning, tracker sync with dry runs, and CV screening."
+    },
+    {
+      "name": "marketing-ops",
+      "source": "./plugins/marketing-ops",
+      "description": "Social tracking, review-campaign quotas and multi-size key visuals."
+    },
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Weekly release crash triage, release test plans and AI QC regression tests."
+    },
+    {
+      "name": "data-product",
+      "source": "./plugins/data-product",
+      "description": "Data requests with written metric definitions, request intake and archive search."
+    },
+    {
+      "name": "legal",
+      "source": "./plugins/legal",
+      "description": "Audit-findings drafting with redaction, and a compliance obligations calendar."
+    }
+  ]
+}
