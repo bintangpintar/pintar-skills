@@ -1,8 +1,0 @@
-{
-  "name": "core",
-  "description": "Core skills for everyone: make your own skill, numbers by script, data safety, writing rules down, plus curated ECC skills.",
-  "version": "0.2.0",
-  "author": {
-    "name": "Pi Labs"
-  }
-}

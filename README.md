@@ -1,74 +1,62 @@
 # pintar-skills
 
-Claude Code skills for people who are not engineers but want to stop doing the same manual work every week: reconciling exports, checking lists against rules, logging chats, chasing people, building weekly reports.
-
-You install one plugin, `core`. Then you make **your own** skill for your own work: Claude interviews you, writes it in your words, and tests it on sample data.
+A beginner starter kit for Claude Code: set up a clean workspace with a second brain, think your problem through, and create your own skills. Everything here is curated from well-known public skill repos, plus one setup skill.
 
 ## Install
 
 In Claude Code (VS Code extension or terminal), type:
 
-```
+```text
 /plugin marketplace add bintangpintar/pintar-skills
-/plugin install core@pintar-skills
+/plugin install starter@pintar-skills
 ```
 
-Or from a terminal:
+If it shows as disabled, type `/plugin enable starter@pintar-skills`, then start a new session.
 
-```
-claude plugin marketplace add bintangpintar/pintar-skills
-claude plugin install core@pintar-skills
-claude plugin enable core@pintar-skills
-```
+## Three steps
 
-If the plugin shows as disabled, enable it (`/plugin enable core@pintar-skills`) and start a new session. Check it worked by asking Claude: "which pintar skills do you have?"
+1. **Set up.** Open an empty folder in VS Code, open Claude Code and say **"set up my workspace"**. You get a clean folder with your brief, your rules, a second brain (`notes/`, an Obsidian vault) and safe settings.
+2. **Get grilled.** Describe the job you want to stop doing by hand and say **"grill me"**. Claude asks round after round of questions, with a recommended answer for each, until your steps and rules are clear.
+3. **Make it a skill.** Say **"make it a skill"**. `skill-creator` writes the skill with you, tests it, and improves it.
 
-## Make your skill
+## What's in `starter`
 
-Open your workspace in Claude Code and say: **"make my skill"**.
+| Skill | From | What it does |
+|---|---|---|
+| `setup-workspace` | this repo | Creates your workspace, second brain and safety settings |
+| `grill-me` + `grilling` | [Matt Pocock](https://github.com/mattpocock/skills) | Interviews you until your plan is clear |
+| `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock/skills) | How to write good skills and AGENTS.md files |
+| `skill-creator` | [Anthropic](https://github.com/anthropics/skills) | Creates, tests and improves skills |
+| `search-first` | [everything-claude-code](https://github.com/affaan-m/everything-claude-code) | Looks for an existing tool before building one |
+| `safety-guard` | everything-claude-code | Asks before destructive commands; can lock writes to one folder |
+| `regex-vs-llm-structured-text` | everything-claude-code | Code parses the regular cases, AI only checks the odd ones |
+| `knowledge-ops` | everything-claude-code | Organises notes and knowledge |
+| `google-workspace-ops` | everything-claude-code | Works across Drive, Docs, Sheets and Slides |
 
-The `make-my-skill` skill will:
+## Also recommended (install from the source)
 
-1. Ask which one job you want the AI to do.
-2. Interview you, one question at a time: data sources, steps, your rules and numbers, exceptions, what "done" looks like, what it must never do.
-3. Read it back to you until it's right.
-4. Write the skill to `.claude/skills/<name>/SKILL.md` in your workspace.
-5. Make fake sample data with your columns and your tricky cases.
-6. Run it, ask what's wrong, and fix it until the result matches how you work.
+| Plugin | Install | Why |
+|---|---|---|
+| Anthropic document skills | `/plugin marketplace add anthropics/skills` then `/plugin install document-skills@anthropic-agent-skills` | Read and create Excel, Word, PowerPoint and PDF |
+| Obsidian skills | `/plugin marketplace add kepano/obsidian-skills` then `/plugin install obsidian@obsidian-skills` | Work with your `notes/` vault: Markdown, Bases, Canvas |
 
-## What's in `core`
+`setup-workspace` adds both to your workspace settings, so Claude Code offers them when you open the folder.
 
-| Skill | What it does |
-|---|---|
-| `make-my-skill` | Turns your repeated work into your own skill, tested on sample data |
-| `numbers-by-script` | Counting, totals and matching run in a small script, never in the AI's head |
-| `data-safety` | Originals stay read-only, personal data is masked, nothing leaves without your yes |
-| `write-down-rules` | Every correction you make becomes a rule in `me/rules.md` |
-| `regex-vs-llm-structured-text` | Code parses the regular cases, AI only checks the odd ones |
-| `safety-guard` | Asks before destructive commands; can lock writes to one folder |
-| `search-first` | Looks for an existing tool before building one |
-| `google-workspace-ops` | Works across Drive, Docs, Sheets and Slides |
-| `knowledge-ops` | Organises notes and knowledge across files |
+Not recommended for beginners: installing all of everything-claude-code (300+ skills, agents and hooks) or Matt Pocock's full engineering set. The useful beginner pieces are already in `starter`.
+
+## The rules your workspace follows
+
+Written into your `AGENTS.md` by `setup-workspace`:
+
+1. **Numbers by script.** Counting, totals and matching run in a small script, never in the AI's head.
+2. **Data stays local.** The AI sees column names and a few masked rows. Originals are never edited.
+3. **People send.** Messages to customers, vendors or colleagues are drafts. You send them.
+4. **Corrections become rules** in `me/rules.md`, so you never explain the same thing twice.
 
 ## Examples
 
-[`examples/`](examples/) has finished example skills for common jobs (bank reconciliation, tax equalisation, account verification, CV screening, release testing and more). They are for reference, not for installing: your rules are different.
+[`examples/`](examples/) has finished example skills for common jobs (bank reconciliation, tax equalisation, account verification, CV screening, release testing and more). Reference only: make yours from your own work.
 
-## Start a workspace
+## Credits and licences
 
-1. Download this repo (green **Code** button, then **Download ZIP**) and copy the `workspace-starter` folder somewhere you keep work, for example `Documents/my-workspace`.
-2. Open that folder in VS Code and open Claude Code.
-3. Fill in `AGENTS.md` and `me/brief.md`, or paste your brief.
-4. Say "make my skill".
-
-The starter's `.claude/settings.json` already points at this marketplace and turns on `core`. It also stops Claude from reading `private/` and from editing your original files in `input/`.
-
-## The three rules every skill follows
-
-1. **Numbers by script.** Counting, totals and matching run in a small script, never in the AI's head. Same input, same output.
-2. **Data stays local.** The AI sees column names and a few masked rows. Scripts handle the full files on your laptop.
-3. **People send.** Messages to customers, vendors, branches or candidates are drafts. You send them.
-
-## Credits
-
-Skills with a footer come from [everything-claude-code](https://github.com/affaan-m/everything-claude-code) by Affaan Mustafa, MIT licensed (see `LICENSE-ECC`), copied at a fixed commit and reviewed before inclusion. Everything else is MIT licensed (see `LICENSE`).
+See [THIRD_PARTY.md](THIRD_PARTY.md). Third-party skills are copied unchanged at a fixed commit, except the everything-claude-code ones, which carry a source footer.

@@ -8,9 +8,9 @@
   },
   "plugins": [
     {
-      "name": "core",
-      "source": "./plugins/core",
-      "description": "Core skills for everyone: make your own skill, numbers by script, data safety, writing rules down, plus curated ECC skills."
+      "name": "starter",
+      "source": "./plugins/starter",
+      "description": "Beginner starter: set up your workspace and second brain, grill your plan, create your own skills. Curated from Anthropic, Matt Pocock and everything-claude-code."
     }
   ]
 }

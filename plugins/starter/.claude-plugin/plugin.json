@@ -1,0 +1,8 @@
+{
+  "name": "starter",
+  "description": "Beginner starter: set up your workspace and second brain, grill your plan, create your own skills. Curated from Anthropic, Matt Pocock and everything-claude-code.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Pi Labs"
+  }
+}
