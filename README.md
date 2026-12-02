@@ -23,7 +23,7 @@ After setup:
 3. **"triage the inbox"**, then **"make it a skill"**.
 4. **"what's next?"** at any time. `GUIDE.md` in your workspace lists every mission and what to do while Claude works.
 
-Have a seed pack from your coach? Say **"start the simulation"** to rehearse on fake data shaped like your real job, with planted traps and a score.
+Have a practice pack from your coach? Say **"start the simulation"** to rehearse on fake data shaped like your real job, with planted traps and a score.
 
 ### What's in `starter`
 
@@ -33,7 +33,7 @@ Have a seed pack from your coach? Say **"start the simulation"** to rehearse on 
 | `onboard-me` | this repo | Learns your work from Slack and Drive, proposes skills |
 | `spec-workflow` | this repo | Fills a workflow spec with real numbers |
 | `triage-inbox` | this repo | Files raw files safely, with your OK |
-| `start-simulation` | this repo | Rehearsal on a seed pack, with a score |
+| `start-simulation` | this repo | Rehearsal on a practice pack, with a score |
 | `prepare-integration` | this repo | What you need to connect a workflow, and who to ask |
 | `what-next` · `lint-workspace` · `pack-summary` · `papercut` | this repo | Next step, tidiness and skill-quality check, one-page progress, log problems so they get fixed |
 | `brainstorming` · `writing-plans` · `executing-plans` · `systematic-debugging` · `verification-before-completion` · `dispatching-parallel-agents` | [superpowers](https://github.com/obra/superpowers) | Think it through, plan, execute, debug, check before calling it done, run helpers in parallel |

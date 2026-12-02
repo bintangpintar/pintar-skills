@@ -13,7 +13,7 @@ When Claude asks "allow?" to save a skill or change settings, click allow: those
 | building your skill | write 3 rules you check in your head and 1 mistake you have seen: they become `me/rules.md` and your first test |
 | running the skill | open the "Confirm with your team" list in your SPEC, tick what you know, message your manager the rest |
 
-Two Claude tabs save time: in VS Code open a second Claude Code session in the same folder. Tab 1 runs "onboard me" (reads Slack), tab 2 runs "start the simulation" (works on your seed).
+Two Claude tabs save time: in VS Code open a second Claude Code session in the same folder. Tab 1 runs "onboard me" (reads Slack), tab 2 runs "start the simulation" (works on your practice pack).
 
 ## Day 1 (about 60 minutes)
 

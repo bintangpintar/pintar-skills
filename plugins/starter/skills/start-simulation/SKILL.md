@@ -1,6 +1,6 @@
 ---
 name: start-simulation
-description: "Use when the user says 'start the simulation', 'load my seed', 'start simulation <function>', 'mulai simulasi', or gives a path to a seed or simulation folder. Loads a seed pack (their prepared brief, workflow spec and fake data) into the workspace, coaches them through triage, spec, skill building and a run, then scores which planted traps their skill caught."
+description: "Use when the user says 'start the simulation', 'load my practice pack', 'start simulation <function>', 'mulai simulasi', or gives a path to a practice pack or simulation folder. Loads a practice pack (their prepared brief, workflow spec and fake data) into the workspace, coaches them through triage, spec, skill building and a run, then scores which planted traps their skill caught."
 license: MIT
 ---
 
@@ -8,14 +8,14 @@ license: MIT
 
 A safe rehearsal on fake data before real work. Reply in the user's language.
 
-## A seed pack contains
+## A practice pack contains
 
 `me/brief.md`, `knowledge/entities/<slug>/facts.md`, `workflows/<workflow>/SPEC.md`, `workflows/<workflow>/sample/` (fake files), `workflows/<workflow>/evals/expected.md` (traps and the right answers, hidden from the user until scoring) and `SIMULATION.md` (the scenario).
 
 ## Steps
 
-1. **Find the seed.** Ask for the folder path (or a zip to extract). Check it has `SIMULATION.md`.
-2. **Load it.** Copy the seed into the workspace, keeping its paths. Never overwrite an existing file: if one exists, show the difference and ask. Add every file to `index.md` and a line to `log.md`.
+1. **Find the practice pack.** Ask for the folder path (or a zip to extract). Check it has `SIMULATION.md`.
+2. **Load it.** Copy the practice pack into the workspace, keeping its paths. Never overwrite an existing file: if one exists, show the difference and ask. Add every file to `index.md` and a line to `log.md`.
 3. **Stage the inbox.** Ask the user to copy the files from `workflows/<workflow>/sample/` into `inbox/` in the VS Code Explorer (Claude cannot write into `inbox/` by design), so they practise triage.
 4. **Show the scenario** from `SIMULATION.md` in 3 lines: the job, the files, what "done" means. Do not reveal the traps.
 5. **Coach through the loop**, one step at a time, waiting for the user each time:
@@ -29,5 +29,5 @@ A safe rehearsal on fake data before real work. Reply in the user's language.
 
 ## Rules
 
-- Seed data is fake. If a sample looks like real personal data, stop and tell the user.
+- practice pack data is fake. If a sample looks like real personal data, stop and tell the user.
 - Keep `evals/expected.md` hidden until step 6, so the score is honest.
