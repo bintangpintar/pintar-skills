@@ -1,6 +1,7 @@
 ---
 name: onboard-me
 description: "Use after setup-workspace when the user says 'onboard me', 'learn my work', 'fill my workspace', 'kenali kerjaan saya', or 'suggest skills'. Reads the Slack channels and Google Drive folders the user chooses, drafts their charter, glossary, company facts, people by role and workflow candidates, confirms each with them, then proposes skills to build. Summaries and links only."
+license: MIT
 ---
 
 # onboard-me
@@ -22,12 +23,12 @@ Check that Slack and Google Drive tools are available. If one is missing, tell t
 ## Phase 2: pick sources
 
 1. List the channels and group DMs where they were most active in the last 30 days, with a one-line guess of what each is about. Do not read message content yet.
-2. Ask them to choose up to 5 sources: project channels, group DMs, specific DMs, and any Google Drive folder links they paste.
+2. Ask them to choose up to 5 sources (in a live training session, suggest 2 sources and 30 days so it finishes in a few minutes; more later): project channels, group DMs, specific DMs, and any Google Drive folder links they paste.
 3. Write the choices to `knowledge/sources.md` (pointers only). Nothing is read before this step.
 
 ## Phase 3: read and infer
 
-For each chosen source, read the last 60 days at most. Extract only:
+For each chosen source, read the last 60 days at most (30 in a live session). Where you can, read each source in a background helper (Agent tool) on a cheaper model that returns only the extracted summary. Extract only:
 - recurring requests and jobs (what, who asks, how often, which files go back and forth)
 - schedules and deadlines (month-end, weekly, release day)
 - who requests, who approves, who reviews (by role)

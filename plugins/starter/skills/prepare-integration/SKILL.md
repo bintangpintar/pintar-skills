@@ -1,6 +1,7 @@
 ---
 name: prepare-integration
 description: "Use when the user asks 'what do I need to connect this?', 'how do I make this automatic?', 'prepare integration', 'butuh apa untuk connect', or when a workflow's SPEC.md has an Integration level above 0. Checks which connectors are already live, lists what is missing, and drafts the request message to whoever grants it."
+license: MIT
 ---
 
 # prepare-integration

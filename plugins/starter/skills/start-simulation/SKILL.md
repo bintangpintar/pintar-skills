@@ -1,6 +1,7 @@
 ---
 name: start-simulation
 description: "Use when the user says 'start the simulation', 'load my seed', 'start simulation <function>', 'mulai simulasi', or gives a path to a seed or simulation folder. Loads a seed pack (their prepared brief, workflow spec and fake data) into the workspace, coaches them through triage, spec, skill building and a run, then scores which planted traps their skill caught."
+license: MIT
 ---
 
 # start-simulation

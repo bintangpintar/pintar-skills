@@ -25,7 +25,6 @@
     }
   },
   "enabledPlugins": {
-    "starter@pintar-skills": true,
     "document-skills@anthropic-agent-skills": true
   }
 }

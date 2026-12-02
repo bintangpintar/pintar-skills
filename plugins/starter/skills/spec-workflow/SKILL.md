@@ -1,6 +1,7 @@
 ---
 name: spec-workflow
 description: "Use when the user says 'spec my workflow', 'put numbers on this job', 'add a workflow', or when a workflow's SPEC.md is missing fields. Interviews the user in short rounds to fill every field of workflows/<name>/SPEC.md, including hours, volume and people, so the job can be automated and measured."
+license: MIT
 ---
 
 # spec-workflow

@@ -1,6 +1,7 @@
 ---
 name: pack-summary
 description: "Use when the user says 'pack summary', 'summarise my workspace', 'show my progress', or a coach asks for a status. Produces a one-page summary of the workspace: missions done, workflows with status and hours, total hours mapped, and what is missing. No raw data."
+license: MIT
 ---
 
 # pack-summary
@@ -22,6 +23,7 @@ Missions: <done>/10  (next: <mission>)
 Total hours per week mapped: <sum>   Target: <sum>   Potential saving: <difference>
 Skills built: <list>   Eval cases: <count>
 Gaps: <missing fields, inferred items, stale facts>
+Open papercuts: <count, top 3 one-liners>
 ```
 
 3. Mark estimates as estimates. Never include customer, employee or candidate data, amounts from real files, or message content.

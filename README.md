@@ -8,22 +8,20 @@ A beginner starter for Claude Code, built from well-known open skills. Pick the 
 
 ## 1. Get my own work done
 
-In Claude Code (VS Code extension or terminal), type:
+**Fastest way:** open an empty folder in VS Code (for example `C:\work\your-name` or `~/work/your-name`, never OneDrive or iCloud), open Claude Code and say:
 
-```text
-/plugin marketplace add bintangpintar/pintar-skills
-/plugin install starter@pintar-skills
-/plugin marketplace add anthropics/skills
-/plugin install document-skills@anthropic-agent-skills
-```
+> Set me up from github.com/bintangpintar/pintar-skills, follow BOOTSTRAP.md
 
-If a plugin shows as disabled, type `/plugin enable <name>`, then start a new session. Then, in an empty folder that is not synced to OneDrive or iCloud (for example `C:\work\your-name` or `~/work/your-name`):
+Watch the folders and files appear in the Explorer. Nothing to install: the helpers use PowerShell on Windows and bash on Mac. While you answer a few questions, helpers scout your Slack, Drive and recent files in the background.
 
-1. **"set up my workspace"**: creates a workspace laid out like an agent for your function (charter, schema, knowledge, workflows) with protected folders for raw data.
-2. **"onboard me"**: reads the Slack channels and Drive folders you choose, drafts your charter, glossary, company facts and workflows with you, and suggests your first skill.
-3. **"spec my workflow"**: puts numbers on the job (hours, volume, people) so it can be measured.
-4. **"triage the inbox"**, then **"make it a skill"**: file a fake or masked sample and build the skill with `skill-creator`.
-5. **"what's next?"** at any time. `GUIDE.md` in your workspace lists every mission.
+Prefer the plugin? `/plugin marketplace add bintangpintar/pintar-skills`, then `/plugin install starter@pintar-skills`, then say "set up my workspace".
+
+After setup:
+
+1. **"onboard me"**: reads the Slack channels and Drive folders you choose, drafts your charter, glossary, company facts and workflows with you, and suggests your first skill.
+2. **"spec my workflow"**: puts numbers on the job (hours, volume, people).
+3. **"triage the inbox"**, then **"make it a skill"**.
+4. **"what's next?"** at any time. `GUIDE.md` in your workspace lists every mission and what to do while Claude works.
 
 Have a seed pack from your coach? Say **"start the simulation"** to rehearse on fake data shaped like your real job, with planted traps and a score.
 
@@ -37,7 +35,8 @@ Have a seed pack from your coach? Say **"start the simulation"** to rehearse on 
 | `triage-inbox` | this repo | Files raw files safely, with your OK |
 | `start-simulation` | this repo | Rehearsal on a seed pack, with a score |
 | `prepare-integration` | this repo | What you need to connect a workflow, and who to ask |
-| `what-next` · `lint-workspace` · `pack-summary` | this repo | Next step, tidiness check, one-page progress |
+| `what-next` · `lint-workspace` · `pack-summary` · `papercut` | this repo | Next step, tidiness and skill-quality check, one-page progress, log problems so they get fixed |
+| `brainstorming` · `writing-plans` · `executing-plans` · `systematic-debugging` · `verification-before-completion` · `dispatching-parallel-agents` | [superpowers](https://github.com/obra/superpowers) | Think it through, plan, execute, debug, check before calling it done, run helpers in parallel |
 | `grill-me` + `grilling` · `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock/skills) | Interviews you until the plan is clear; how to write good skills |
 | `skill-creator` | [Anthropic](https://github.com/anthropics/skills) | Creates, tests and improves skills |
 | `search-first` · `safety-guard` · `regex-vs-llm-structured-text` · `knowledge-ops` · `google-workspace-ops` | [everything-claude-code](https://github.com/affaan-m/everything-claude-code) | Look before building, guard destructive commands, parse text cheaply, organise notes, work across Google files |

@@ -14,5 +14,5 @@ Proposals adapt one of these patterns to the user's confirmed workflow. Each ski
 
 Rules for every recipe:
 - Counting and matching run in a script in `workflows/<workflow>/scripts/`.
-- Outputs follow the naming in `_SCHEMA.md`: get the path from `.claude/tools/outpath.py`, never hard-code `_v01`.
+- Outputs follow the naming in `_SCHEMA.md`: get the path from the `outpath` helper in `.claude/tools/`, never hard-code `_v01`.
 - Every built skill gets a fake sample and one eval case before its status becomes `sample works`.

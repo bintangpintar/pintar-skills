@@ -1,6 +1,7 @@
 ---
 name: what-next
 description: "Use when the user says 'what's next?', 'what should I do now', 'terus ngapain?', 'aku harus apa', or seems stuck. Checks the workspace state against the missions in GUIDE.md and answers with the single next mission and the exact sentence to type."
+license: MIT
 ---
 
 # what-next
