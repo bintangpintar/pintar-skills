@@ -12,3 +12,8 @@
 !/me/
 !/knowledge/
 !/workflows/
+!/apps/
+/apps/**/.env*
+/apps/**/node_modules/
+/apps/**/.next/
+/apps/**/.vercel/

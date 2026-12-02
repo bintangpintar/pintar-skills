@@ -31,6 +31,7 @@ Loaded every session. Follow it exactly. If something does not fit, ask; never i
 | two sources that disagree | `records/reconciliation-log.md` | |
 | a one-off analysis, meeting notes, Slack digests | `notes/` | `YYYY-MM-DD-<topic>.md` |
 | a draft message or document | `drafts/` | |
+| an app built from a job (code, plan, review) | `apps/<job>/` | same name as the job |
 | my personal style preference | `me/rules.md` | |
 | a correction about how a job is done | that workflow's `SPEC.md` and skill | |
 | a correction about one company | that company's `facts.md` | |
@@ -48,8 +49,8 @@ Never keep two "current" versions. Rename the old one with `-YYYY-MM-DD`, add a 
 
 ## Workflow status
 
-`idea` → `spec` → `sample works` → `eval passes` → `real cycle`. Set it in each `SPEC.md`.
+`idea` → `spec` → `sample works` → `eval passes` → `real cycle` → `app preview`. Set it in each `SPEC.md`.
 
 ## What goes into git
 
-Only `AGENTS.md`, `CLAUDE.md`, `_SCHEMA.md`, `GUIDE.md`, `index.md`, `.claude/`, `me/`, `knowledge/` and `workflows/`. Everything else (`inbox/`, `data/`, `records/`, `notes/`, `drafts/`, `log.md`) stays on this laptop.
+Only `AGENTS.md`, `CLAUDE.md`, `_SCHEMA.md`, `GUIDE.md`, `index.md`, `.claude/`, `me/`, `knowledge/`, `workflows/` and the code in `apps/` (never its `.env` files or `node_modules`). Everything else (`inbox/`, `data/`, `records/`, `notes/`, `drafts/`, `log.md`) stays on this laptop.
