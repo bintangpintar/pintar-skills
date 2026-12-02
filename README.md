@@ -35,7 +35,7 @@ Have a practice pack from your coach? Say **"start the simulation"** to rehearse
 | `triage-inbox` | this repo | Files raw files safely, with your OK |
 | `start-simulation` | this repo | Rehearsal on a practice pack, with a score |
 | `prepare-integration` | this repo | What you need to connect a workflow, and who to ask |
-| `convert-to-app` | this repo | Turns a proven job into a small app (Next.js, Supabase, Vercel) with a safety checklist; preview only, production after review |
+| `convert-to-app` | this repo | Shows similar products, proposes the flow, builds a small app (Next.js, Supabase) and deploys it live on Vercel through the connectors, with a team login and a safety checklist |
 | `what-next` · `lint-workspace` · `pack-summary` · `papercut` | this repo | Next step, tidiness and skill-quality check, one-page progress, log problems so they get fixed |
 | `brainstorming` · `writing-plans` · `executing-plans` · `systematic-debugging` · `verification-before-completion` · `dispatching-parallel-agents` | [superpowers](https://github.com/obra/superpowers) | Think it through, plan, execute, debug, check before calling it done, run helpers in parallel |
 | `grill-me` + `grilling` · `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock/skills) | Interviews you until the plan is clear; how to write good skills |
@@ -63,7 +63,7 @@ When a tool works for you and your team wants to use it, it becomes an app with 
 | [Supabase agent skills](https://github.com/supabase/agent-skills): `/plugin marketplace add supabase/agent-skills` | Supabase and Postgres best practices: database, auth, row-level security |
 | [Vercel agent skills](https://github.com/vercel-labs/agent-skills): `npx skills add vercel-labs/agent-skills` | Deploy to Vercel, React and web design best practices |
 
-Say **"convert to app"** once a job works as a skill and passes its test cases: it plans the app with you, builds it with a 12-point safety checklist and deploys a preview with fake data. Before a team uses anything that touches customer data, employee data or money, get it reviewed. Inside a company, that means your engineering or platform team.
+Say **"convert to app"** once a job works as a skill: it shows you similar products, proposes the screens and flow for you to react to, then builds and deploys a live app on Vercel and Supabase (through their connectors, nothing to install) with a team login, your workspace knowledge and fake data. Optional for richer design: [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (needs Python). Before a team uses anything that touches customer data, employee data or money, get it reviewed. Inside a company, that means your engineering or platform team.
 
 Not recommended for beginners: installing all of everything-claude-code (300+ skills, agents and hooks) or Matt Pocock's full engineering set. The beginner pieces are already in `starter`.
 
