@@ -1,25 +1,27 @@
 {
   "permissions": {
     "deny": [
-      "Read(./private/**)",
-      "Edit(./projects/*/input/**)",
-      "Write(./projects/*/input/**)"
+      "Edit(./inbox/**)",
+      "Edit(./work/*/input/**)",
+      "Write(./work/*/input/**)"
     ]
   },
   "extraKnownMarketplaces": {
     "pintar-skills": {
-      "source": { "source": "github", "repo": "bintangpintar/pintar-skills" }
+      "source": {
+        "source": "github",
+        "repo": "bintangpintar/pintar-skills"
+      }
     },
     "anthropic-agent-skills": {
-      "source": { "source": "github", "repo": "anthropics/skills" }
-    },
-    "obsidian-skills": {
-      "source": { "source": "github", "repo": "kepano/obsidian-skills" }
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
     }
   },
   "enabledPlugins": {
     "starter@pintar-skills": true,
-    "document-skills@anthropic-agent-skills": true,
-    "obsidian@obsidian-skills": true
+    "document-skills@anthropic-agent-skills": true
   }
 }

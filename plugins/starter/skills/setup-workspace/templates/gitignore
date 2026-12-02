@@ -1,0 +1,5 @@
+# raw files are confidential by default: keep them on this laptop only
+inbox/*
+!inbox/.gitkeep
+work/*/input/
+.DS_Store

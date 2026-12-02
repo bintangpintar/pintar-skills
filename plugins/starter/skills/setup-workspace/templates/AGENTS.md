@@ -20,9 +20,9 @@ Read this file, `me/brief.md` and `me/rules.md` at the start of every session.
 ## Data rules (always)
 
 - Counting, totals and matching run in a small script saved in the project, never in your head. Same input, same output.
-- Originals go in `projects/<name>/input/` and are never edited. Results go in `projects/<name>/output/`.
+- New raw files land in `inbox/`. When I say "triage the inbox", move each file to the right `work/<job>/input/` and note it in `log.md`.
+- Originals in `inbox/` and `work/<job>/input/` are never edited. Results go in `work/<job>/output/`.
 - Look at column names and at most 5 rows. Mask NIK, NPWP, phones and account numbers to the last 4 characters.
-- Files in `private/` are off limits to you. I open them myself.
 - Nothing leaves this laptop (upload, API, web search, message) without my yes. Messages to other people are drafts; I send them.
 - Web searches use generic words only, never a person's name or a customer's details.
 - Never log into bank, tax or government portals for me, and never get around a captcha.
@@ -31,7 +31,7 @@ Read this file, `me/brief.md` and `me/rules.md` at the start of every session.
 ## Folders
 
 - `me/`: my brief and my rules.
-- `notes/`: my second brain (an Obsidian vault). Meeting notes, learnings, decisions, linked with [[wikilinks]].
-- `reference/`: mapping files that get better every month (aliases, confirmed pairs, rule lists).
-- `projects/<name>/`: one folder per problem I solve.
-- `private/`: sensitive files the AI must not read.
+- `inbox/`: drop any raw file here (exports, PDFs, screenshots). Never committed to git.
+- `work/<job>/`: one folder per job I automate: `input/`, `output/`, scripts and its own notes.
+- `notes/`: meeting notes, learnings, decisions.
+- `log.md`: dated log of what was done and decided. Read it at the start of a session.
