@@ -18,6 +18,7 @@ Fill one workflow's `SPEC.md` completely, with the user's real numbers. Reply in
    3. Inputs, outputs, approver, error rate or pain today.
    4. Steps today, in order, and the rules or judgement at each step.
    5. Autonomy target (suggest, draft, act with approval) and target hours.
+   6. Exposure: who uses the output, who could start it themselves without the user, what a person still has to do, how many hours would disappear, and the target form.
 4. **Confirm inferred items.** Ask about each "(inferred)" value and remove the mark once confirmed.
 5. **Write `SPEC.md`.** Numbers the user cannot give become "unknown, estimate: ..." with their best guess. Set status to `spec` only when every field in the table has a value or an estimate.
 6. **Update** `index.md` and add one line to `log.md`.

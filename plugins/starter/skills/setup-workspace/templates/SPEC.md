@@ -25,6 +25,18 @@ Last updated: {{DATE}}
 
 Write "unknown, estimate: ..." when a number is a guess. Mark anything that came from Slack or Drive and is not confirmed yet as "(inferred)".
 
+## Exposure
+
+Who could use this without me in the middle.
+
+| Field | Value |
+|---|---|
+| Who uses the output today | |
+| Who could start it themselves (requesters, managers, customers, a schedule) | |
+| What a person still has to do (exceptions, approvals, judgement) | |
+| Hours per week that disappear if others start it themselves | |
+| Target form (my own skill, a shared agent in Slack, a feature in an existing system, an app) | |
+
 ## Integration
 
 | Field | Value |
