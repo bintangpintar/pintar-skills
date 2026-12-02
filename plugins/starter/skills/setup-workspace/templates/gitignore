@@ -1,5 +1,14 @@
-# raw files are confidential by default: keep them on this laptop only
-inbox/*
-!inbox/.gitkeep
-work/*/input/
-.DS_Store
+# Allow-list: everything is ignored except what is listed below.
+# inbox/, data/, records/, notes/, drafts/ and log.md never reach git.
+/*
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/_SCHEMA.md
+!/GUIDE.md
+!/index.md
+!/.claude/
+/.claude/settings.local.json
+!/me/
+!/knowledge/
+!/workflows/

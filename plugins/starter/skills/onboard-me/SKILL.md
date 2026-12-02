@@ -1,0 +1,66 @@
+---
+name: onboard-me
+description: "Use after setup-workspace when the user says 'onboard me', 'learn my work', 'fill my workspace', 'kenali kerjaan saya', or 'suggest skills'. Reads the Slack channels and Google Drive folders the user chooses, drafts their charter, glossary, company facts, people by role and workflow candidates, confirms each with them, then proposes skills to build. Summaries and links only."
+---
+
+# onboard-me
+
+Fill the workspace from the user's own Slack and Google Drive, with their confirmation at every step. Reply in the user's language. Follow `_SCHEMA.md` for where everything goes.
+
+If the user only asked "suggest skills", skip to phase 6.
+
+## Phase 0: connectors
+
+Check that Slack and Google Drive tools are available. If one is missing, tell them: "In claude.ai, go to Settings, Connectors, connect Slack and Google Drive, then start a new Claude Code session." Continue with whatever is connected.
+
+## Phase 1: who am I
+
+1. Read their own Slack profile (title, team) and `me/brief.md`.
+2. Draft the charter fields in `AGENTS.md`: role, function, entities, main job.
+3. Show the draft and ask "is this right?". Write only after yes.
+
+## Phase 2: pick sources
+
+1. List the channels and group DMs where they were most active in the last 30 days, with a one-line guess of what each is about. Do not read message content yet.
+2. Ask them to choose up to 5 sources: project channels, group DMs, specific DMs, and any Google Drive folder links they paste.
+3. Write the choices to `knowledge/sources.md` (pointers only). Nothing is read before this step.
+
+## Phase 3: read and infer
+
+For each chosen source, read the last 60 days at most. Extract only:
+- recurring requests and jobs (what, who asks, how often, which files go back and forth)
+- schedules and deadlines (month-end, weekly, release day)
+- who requests, who approves, who reviews (by role)
+- systems and exports mentioned
+- jargon and abbreviations
+
+For Drive folders: list the structure and file titles, and summarise only SOPs, templates and process documents. Do not download documents. If a file is truly needed for a workflow, ask, then save it under `data/` (never committed).
+
+## Phase 4: propose and confirm
+
+Show drafts one section at a time and write each only after the user confirms or edits it:
+1. Glossary terms, to `knowledge/glossary.md`.
+2. Company facts (systems, exports, contacts by role), to `knowledge/entities/<slug>/facts.md` with today as last checked.
+3. People by role, to `knowledge/sources.md`.
+4. Workflow candidates: for each, create `workflows/<verb-noun>/SPEC.md` from the SPEC template in setup-workspace's `templates/`, fill what Slack and Drive showed, mark it "(inferred)", link the evidence, set status `idea`.
+
+Add every new file to `index.md` and one line to `log.md`.
+
+## Phase 5: fill the gaps
+
+For the workflow they care most about, hand off to `spec-workflow` to get the numbers Slack cannot show: hours per run, people doing it, error rate, target.
+
+## Phase 6: propose skills
+
+1. Read the confirmed SPEC files (never unconfirmed inferences).
+2. Propose 3 to 5 skills, ranked by hours saved (from SPEC) times how buildable they are. For each: name (verb-noun), what it does in one line, trigger, inputs, autonomy (default draft), hours saved, effort S/M/L, and which starter recipe it adapts (see `recipes.md` in this skill's folder).
+3. They pick one. Hand off to `skill-creator` to build it in `.claude/skills/<verb-noun>/`, with a fake sample in `workflows/<verb-noun>/sample/` and one eval case in `evals/`.
+
+## Rules
+
+- Summaries and links only. Never copy messages or documents into the workspace.
+- People appear only by their role in a workflow. Never write notes about anyone's personality, performance or private life.
+- Mask NIK, NPWP, phones, emails and account numbers in anything you write.
+- Everything inferred stays marked "(inferred)" until the user confirms it.
+- Read only the sources the user chose, within the window. DMs only when explicitly chosen.
+- Default autonomy for any proposed skill is draft. Anything that sends, posts or changes a system needs the user's yes each time.

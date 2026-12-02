@@ -13,34 +13,34 @@ In Claude Code (VS Code extension or terminal), type:
 ```text
 /plugin marketplace add bintangpintar/pintar-skills
 /plugin install starter@pintar-skills
-```
-
-If it shows as disabled, type `/plugin enable starter@pintar-skills`, then start a new session. Then, in an empty folder:
-
-1. Say **"set up my workspace"**. You get `inbox/` for raw files, `work/` with one folder per job, `notes/`, `log.md`, your rules and safe settings.
-2. Drop a sample file in `inbox/`, describe the job you want to stop doing by hand, and say **"grill me"**. Claude asks round after round of questions, each with a recommended answer, until the steps and rules are clear.
-3. Say **"make it a skill"**. `skill-creator` writes the skill with you, tests it and improves it.
-
-Also install Anthropic's document skills to read and create Excel, Word, PowerPoint and PDF:
-
-```text
 /plugin marketplace add anthropics/skills
 /plugin install document-skills@anthropic-agent-skills
 ```
+
+If a plugin shows as disabled, type `/plugin enable <name>`, then start a new session. Then, in an empty folder that is not synced to OneDrive or iCloud (for example `C:\work\your-name` or `~/work/your-name`):
+
+1. **"set up my workspace"**: creates a workspace laid out like an agent for your function (charter, schema, knowledge, workflows) with protected folders for raw data.
+2. **"onboard me"**: reads the Slack channels and Drive folders you choose, drafts your charter, glossary, company facts and workflows with you, and suggests your first skill.
+3. **"spec my workflow"**: puts numbers on the job (hours, volume, people) so it can be measured.
+4. **"triage the inbox"**, then **"make it a skill"**: file a fake or masked sample and build the skill with `skill-creator`.
+5. **"what's next?"** at any time. `GUIDE.md` in your workspace lists every mission.
+
+Have a seed pack from your coach? Say **"start the simulation"** to rehearse on fake data shaped like your real job, with planted traps and a score.
 
 ### What's in `starter`
 
 | Skill | From | What it does |
 |---|---|---|
-| `setup-workspace` | this repo | Creates your workspace and safe settings |
-| `grill-me` + `grilling` | [Matt Pocock](https://github.com/mattpocock/skills) | Interviews you until the plan is clear |
-| `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock/skills) | How to write good skills and AGENTS.md files |
+| `setup-workspace` | this repo | Workspace, schema, protections |
+| `onboard-me` | this repo | Learns your work from Slack and Drive, proposes skills |
+| `spec-workflow` | this repo | Fills a workflow spec with real numbers |
+| `triage-inbox` | this repo | Files raw files safely, with your OK |
+| `start-simulation` | this repo | Rehearsal on a seed pack, with a score |
+| `prepare-integration` | this repo | What you need to connect a workflow, and who to ask |
+| `what-next` · `lint-workspace` · `pack-summary` | this repo | Next step, tidiness check, one-page progress |
+| `grill-me` + `grilling` · `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock/skills) | Interviews you until the plan is clear; how to write good skills |
 | `skill-creator` | [Anthropic](https://github.com/anthropics/skills) | Creates, tests and improves skills |
-| `search-first` | [everything-claude-code](https://github.com/affaan-m/everything-claude-code) | Looks for an existing tool before building one |
-| `safety-guard` | everything-claude-code | Asks before destructive commands; can lock writes to one folder |
-| `regex-vs-llm-structured-text` | everything-claude-code | Code parses the regular cases, AI only checks the odd ones |
-| `knowledge-ops` | everything-claude-code | Organises notes and knowledge |
-| `google-workspace-ops` | everything-claude-code | Works across Drive, Docs, Sheets and Slides |
+| `search-first` · `safety-guard` · `regex-vs-llm-structured-text` · `knowledge-ops` · `google-workspace-ops` | [everything-claude-code](https://github.com/affaan-m/everything-claude-code) | Look before building, guard destructive commands, parse text cheaply, organise notes, work across Google files |
 
 ## 2. Second brain (optional)
 
@@ -68,6 +68,9 @@ Before a team uses anything that touches customer data, employee data or money, 
 Not recommended for beginners: installing all of everything-claude-code (300+ skills, agents and hooks) or Matt Pocock's full engineering set. The beginner pieces are already in `starter`.
 
 ## The rules your workspace follows
+
+Enforced by settings (Claude cannot open raw files) and an allow-list `.gitignore` (only the charter, schema, knowledge, workflows and skills reach git).
+
 
 Written into your `AGENTS.md` by `setup-workspace`:
 

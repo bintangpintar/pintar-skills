@@ -1,9 +1,13 @@
 {
   "permissions": {
     "deny": [
+      "Read(./inbox/**)",
       "Edit(./inbox/**)",
-      "Edit(./work/*/input/**)",
-      "Write(./work/*/input/**)"
+      "Write(./inbox/**)",
+      "Read(./data/*/*/input/**)",
+      "Edit(./data/*/*/input/**)",
+      "Write(./data/*/*/input/**)",
+      "Read(~/Downloads/**)"
     ]
   },
   "extraKnownMarketplaces": {
