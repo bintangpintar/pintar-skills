@@ -10,13 +10,16 @@ Set up a beginner's workspace in about 10 minutes. Explain each step in one plai
 
 ## Steps
 
-1. **Ask in one message:**
-   1. Name and role.
-   2. Function: finance, tax, legal or compliance, HR, talent acquisition, operations or CS, marketing, engineering or QA, data or product, or other.
-   3. Which companies (entities) they work for. Give each a short slug: lowercase, no spaces, not a part of another slug.
-   4. The one job they most want to stop doing by hand.
-   5. Windows or Mac.
-   6. Where to put the workspace. Default: `C:\work\<short-name>` on Windows, `~/work/<short-name>` on Mac.
+1. **Ask in one message, using this wording** (translate if they write in another language). Detect Windows or Mac yourself instead of asking. If the current folder is empty and safe (step 2), use it as the workspace instead of asking where.
+
+   > 1. **Your name and role?** For example: "Rina, Finance Accounting".
+   > 2. **Which team are you in?** Finance, tax, legal or compliance, HR, talent acquisition, operations or customer service, marketing, engineering or QA, data or product, or other.
+   > 3. **Which companies do you do this work for?** List all of them if you work for more than one. I keep each company's files in its own folder so they never get mixed.
+   > 4. **Which one task do you most want to stop doing by hand?** One sentence is enough, for example "matching the bank statement with the ERP every month".
+   > 5. **Do you want an undo history?** (recommended: yes) Every time your rules or skills change, a snapshot is saved, so you can go back if something breaks. It stays on this laptop and is never uploaded.
+   > 6. **Did your coach send you a practice pack?** It is a folder or zip with your name on it, containing fake data shaped like your real job, for a safe practice run. If yes, tell me where it is (for example Downloads). If you are not sure, say no: you can load it later.
+
+   Turn their company names into short slugs yourself (lowercase, no spaces, not a part of another slug) and show them.
 2. **Refuse cloud-synced locations.** If the path contains `OneDrive`, `iCloud`, `Mobile Documents`, `Dropbox`, `Google Drive` or `CloudStorage`, or is inside Documents or Desktop, say in one line that raw files would be copied to the cloud, and suggest the default. Do not continue until the path is safe.
 3. **Check the tools.** Nothing needs installing: the helpers use PowerShell on Windows and bash on Mac, both built in. Run `git --version`; if git is missing, skip version history (step 7).
 4. **Create the folders** in one command: `.claude/tools/`, `me/`, `knowledge/sops/`, `knowledge/templates/`, `knowledge/entities/<slug>/` for each entity, `workflows/`, `.claude/skills/`, `inbox/`, `data/`, `records/`, `notes/`, `drafts/`.
@@ -32,7 +35,7 @@ Set up a beginner's workspace in about 10 minutes. Explain each step in one plai
 
    Then check: `AGENTS.md` contains `## Data rules (always)` and `CLAUDE.md` imports `_SCHEMA.md`. If not, copy again.
 6. **Settings.** If `.claude/settings.json` already exists (installing a plugin with project scope creates one), merge: keep every existing key and plugin, add `permissions` and `extraKnownMarketplaces`. Claude Code asks permission before writing this file: tell the user to click allow, because it protects their raw files.
-7. **Git, only if they want version history.** Run `git init`. Before the first commit, create a throwaway file in `inbox/`, `data/`, `records/`, `notes/` and `drafts/`, run `git status --porcelain`, and confirm none of them appear. Delete the throwaway files, then commit. If any appeared, fix `.gitignore` first. Never push this folder to a public repository.
+7. **Undo history (git), if they said yes to question 5.** Run `git init`. Before the first commit, create a throwaway file in `inbox/`, `data/`, `records/`, `notes/` and `drafts/`, run `git status --porcelain`, and confirm none of them appear. Delete the throwaway files, then commit. If any appeared, fix `.gitignore` first. Never push this folder to a public repository.
 8. **Log it.** Add to `log.md`: today's date, "workspace created".
 9. **Hand off.** Show the tree in one short block, then say: "Next, say 'onboard me'. I will read the Slack channels and Drive folders you choose, learn your work, fill this workspace with you and suggest your first skill. Type 'what's next?' whenever you are unsure."
 
@@ -43,7 +46,7 @@ Right after step 1 is answered, launch these with the Agent tool, in the backgro
 1. **Slack scout:** read the user's own Slack profile and list the 10 channels and group DMs where they were most active in the last 30 days, with a one-line guess per channel. DMs as a count and the other person's role, no names. No message content.
 2. **Drive scout:** search the user's Google Drive and Sheets for recent files that match their main job (titles, links, last modified). No file contents.
 3. **Laptop scout:** list files in the user's Downloads, Documents and Desktop modified in the last 90 days whose names match their main job or companies. Names, sizes and dates only. Never open them.
-4. **Seed loader:** only if the user has a seed pack from their coach, load it with the `start-simulation` steps 1 and 2.
+4. **Seed loader:** only if they said yes to question 6 (practice pack), load it with the `start-simulation` steps 1 and 2.
 
 When they report back:
 - Keep the Slack and Drive lists for `onboard-me`.
