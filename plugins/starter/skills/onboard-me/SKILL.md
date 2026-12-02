@@ -58,7 +58,10 @@ For the workflow they care most about, hand off to `spec-workflow` to get the nu
 
 ## Rules
 
-- Summaries and links only. Never copy messages or documents into the workspace.
+- Summaries and links only. Never quote a message, not even in a draft shown on screen: evidence is a permalink plus a one-line paraphrase in your own words.
+- No amounts, prices, account numbers or customer details from messages, in drafts or files. Say "amounts vary, see link".
+- In drafts and SPEC files, people appear as roles ("PM", "finance approver", "founder"). Names go only in the People by role table of `knowledge/sources.md`, which never goes into git.
+- In phase 2, list DMs as a count with the person's role, not their name, until the user chooses them. Never put email addresses in the charter.
 - People appear only by their role in a workflow. Never write notes about anyone's personality, performance or private life.
 - Mask NIK, NPWP, phones, emails and account numbers in anything you write.
 - Everything inferred stays marked "(inferred)" until the user confirms it.
