@@ -2,7 +2,6 @@
   "permissions": {
     "deny": [
       "Read(./private/**)",
-      "Edit(./private/**)",
       "Edit(./projects/*/input/**)",
       "Write(./projects/*/input/**)"
     ]

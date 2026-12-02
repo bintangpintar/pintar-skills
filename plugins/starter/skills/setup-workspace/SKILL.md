@@ -10,12 +10,14 @@ Set up a beginner's personal workspace in about 10 minutes. Explain each step in
 ## Steps
 
 1. **Ask 4 things, one message:** their name and team; the one job they most want to stop doing by hand; Windows or Mac; where to put the workspace (default: a folder named `my-workspace` in Documents). If the current folder is empty and they are already in it, offer to use it.
-2. **Create the folders:** `me/`, `notes/`, `notes/daily/`, `notes/decisions/`, `reference/`, `projects/`, `private/`, `.claude/`.
-3. **Copy the templates** from this skill's `templates/` folder:
-   - `AGENTS.md` to the root, filling `{{NAME_TEAM}}`, `{{PROBLEM}}`, `{{OS}}` with their answers.
-   - `CLAUDE.md` to the root.
-   - `settings.json` to `.claude/settings.json`.
-   - `brief.md` and `rules.md` to `me/`.
+2. **Create the folders** with one mkdir: `me/`, `notes/`, `notes/daily/`, `notes/decisions/`, `reference/`, `projects/`, `private/`, `.claude/`. Leave `private/` empty.
+3. **Copy the templates word for word.** They are in the `templates/` folder inside this skill's base directory (the path shown when this skill loaded). Read each file and write it unchanged, only replacing `{{NAME_TEAM}}`, `{{PROBLEM}}` and `{{OS}}` with their answers. Do not write your own version, shorten or reword them: the data rules in `AGENTS.md` matter.
+   - `templates/AGENTS.md` to `AGENTS.md`
+   - `templates/CLAUDE.md` to `CLAUDE.md`
+   - `templates/settings.json` to `.claude/settings.json`
+   - `templates/brief.md` to `me/brief.md`, `templates/rules.md` to `me/rules.md`
+
+   Then check: `AGENTS.md` must contain the heading `## Data rules (always)`. If it doesn't, copy it again.
 4. **Ask for their brief.** If they have a written brief, paste it into `me/brief.md`. If not, leave the questions there for later.
 5. **Second brain.** Create `notes/index.md` with a short welcome and links to `[[daily]]` and `[[decisions]]`. Explain: "notes/ is your second brain. Write meeting notes and decisions here; I read them so you never have to explain twice." Suggest installing the free Obsidian app (https://obsidian.md) and opening `notes/` as a vault, optional.
 6. **Add a `.gitignore`** containing `private/`, `projects/*/input/`, `.DS_Store`. If they want version history, run `git init` locally. Tell them: never push this folder to a public GitHub repo.
