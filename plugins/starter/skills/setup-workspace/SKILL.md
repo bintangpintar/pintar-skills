@@ -36,6 +36,7 @@ Set up a beginner's personal workspace in about 10 minutes. Explain each step in
 
 ## Rules
 
-- Never overwrite an existing `AGENTS.md`, `CLAUDE.md`, `.gitignore` or `.claude/settings.json`. If one exists, show the difference and ask.
+- Never overwrite an existing `AGENTS.md`, `CLAUDE.md` or `.gitignore`. If one exists, show the difference and ask.
+- If `.claude/settings.json` already exists (installing a plugin with project scope creates one), merge the template into it: keep every existing key and plugin, add `permissions` and `extraKnownMarketplaces`. Claude Code asks permission before writing this file: tell the user in one line to click allow, because it protects their raw files.
 - Do not put real company or personal data anywhere during setup.
 - Use paths that work on their OS (PowerShell paths on Windows).
