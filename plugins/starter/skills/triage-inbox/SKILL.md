@@ -1,6 +1,6 @@
 ---
 name: triage-inbox
-description: "Use when the user says 'triage the inbox', 'file my inbox', 'rapikan inbox', or drops files in inbox/. Proposes where each raw file goes (company, workflow, month, dated name), waits for the user's OK, then moves the files and records them in index.md."
+description: "Use when the user says 'sort my inbox', 'triage the inbox', 'file my inbox', 'rapikan inbox', or drops files in inbox/. Proposes where each raw file goes (company, workflow, month, dated name), waits for the user's OK, then moves the files and records them in index.md."
 license: MIT
 ---
 

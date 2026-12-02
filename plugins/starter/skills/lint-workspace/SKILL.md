@@ -1,6 +1,6 @@
 ---
 name: lint-workspace
-description: "Use when the user says 'lint my workspace', 'check my workspace', 'rapikan workspace', or once a week. Checks the workspace against _SCHEMA.md and reports problems. Read-only: it fixes nothing without the user's OK."
+description: "Use when the user says 'tidy my workspace', 'lint my workspace', 'check my workspace', 'rapikan workspace', or once a week. Checks the workspace against _SCHEMA.md and reports problems. Read-only: it fixes nothing without the user's OK."
 license: MIT
 ---
 

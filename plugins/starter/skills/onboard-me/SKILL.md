@@ -49,7 +49,7 @@ Add every new file to `index.md` and one line to `log.md`.
 
 ## Phase 5: fill the gaps
 
-For the workflow they care most about, hand off to `spec-workflow` to get the numbers Slack cannot show: hours per run, people doing it, error rate, target.
+For the workflow they care most about, hand off to `spec-workflow` (tell the user: "now let's describe the job with numbers") to get the numbers Slack cannot show: hours per run, people doing it, error rate, target.
 
 ## Phase 6: propose skills
 

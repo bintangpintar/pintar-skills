@@ -1,6 +1,6 @@
 ---
 name: pack-summary
-description: "Use when the user says 'pack summary', 'summarise my workspace', 'show my progress', or a coach asks for a status. Produces a one-page summary of the workspace: missions done, workflows with status and hours, total hours mapped, and what is missing. No raw data."
+description: "Use when the user says 'show my progress', 'pack summary', 'summarise my workspace', 'show my progress', or a coach asks for a status. Produces a one-page summary of the workspace: missions done, workflows with status and hours, total hours mapped, and what is missing. No raw data."
 license: MIT
 ---
 

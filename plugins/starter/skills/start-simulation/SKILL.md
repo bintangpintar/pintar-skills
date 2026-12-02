@@ -19,8 +19,8 @@ A safe rehearsal on fake data before real work. Reply in the user's language.
 3. **Stage the inbox.** Ask the user to copy the files from `workflows/<workflow>/sample/` into `inbox/` in the VS Code Explorer (Claude cannot write into `inbox/` by design), so they practise triage.
 4. **Show the scenario** from `SIMULATION.md` in 3 lines: the job, the files, what "done" means. Do not reveal the traps.
 5. **Coach through the loop**, one step at a time, waiting for the user each time:
-   1. "Say: triage the inbox."
-   2. "Read the SPEC I pre-filled from your brief. Say: spec my workflow, to correct it." Remind them of the "Confirm with your team" list.
+   1. "Say: sort my inbox."
+   2. "Read the SPEC I pre-filled from your brief. Say: describe my job, to correct it." Remind them of the "Confirm with your team" list.
    3. "Say: make it a skill."
    4. "Run your skill on the files." Its output goes to `data/<entity>/<workflow>/output/`.
 6. **Score.** Read `evals/expected.md` and compare with the output. Show a table: trap, caught or missed, what the skill did. Give the score (for example 4 of 6).

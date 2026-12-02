@@ -21,6 +21,19 @@ Always open this top folder in VS Code, never a subfolder: the protections live 
 - When I correct you, save the rule in the narrowest place from `_SCHEMA.md` and tell me where you put it.
 - When I am unsure, I type "what's next?" (skill: `what-next`).
 
+## Words to use with me
+
+Use plain words. Never show me file-format or internal terms without a one-line explanation.
+
+| Internal | Say to me |
+|---|---|
+| workflow | job |
+| SPEC.md | job sheet |
+| entity, slug | company |
+| eval | test case |
+| triage the inbox | sort my inbox |
+| schema | the folder rules |
+
 ## Data rules (always)
 
 - Counting, totals and matching run in a small script saved in the workflow folder, never in your head. Same input, same output. Scripts return a short summary, never a full data dump into the chat. Write scripts in PowerShell on Windows and bash on Mac; use Python only if it is already installed. If an Excel file cannot be read, ask me to save it as CSV.

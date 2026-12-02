@@ -19,8 +19,8 @@ Prefer the plugin? `/plugin marketplace add bintangpintar/pintar-skills`, then `
 After setup:
 
 1. **"onboard me"**: reads the Slack channels and Drive folders you choose, drafts your charter, glossary, company facts and workflows with you, and suggests your first skill.
-2. **"spec my workflow"**: puts numbers on the job (hours, volume, people).
-3. **"triage the inbox"**, then **"make it a skill"**.
+2. **"describe my job"**: puts numbers on the job (hours, volume, people).
+3. **"sort my inbox"**, then **"make it a skill"**.
 4. **"what's next?"** at any time. `GUIDE.md` in your workspace lists every mission and what to do while Claude works.
 
 Have a practice pack from your coach? Say **"start the simulation"** to rehearse on fake data shaped like your real job, with planted traps and a score.

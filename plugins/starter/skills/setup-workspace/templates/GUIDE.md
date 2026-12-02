@@ -21,20 +21,20 @@ Two Claude tabs save time: in VS Code open a second Claude Code session in the s
 |---|---|---|---|
 | 1 | Set up | "set up my workspace" | the folders exist and the charter in `AGENTS.md` is filled |
 | 2 | Let Claude learn your work | "onboard me" | you picked your Slack channels and Drive folders, confirmed the drafts, and picked one proposed skill |
-| 3 | Put numbers on it | "spec my workflow" | the workflow's `SPEC.md` has every field, including hours, volume and people |
-| 4 | Sample data | drop a fake or masked file in `inbox/`, then "triage the inbox" | the file is filed under `data/<company>/<workflow>/input/` |
+| 3 | Put numbers on it | "describe my job" | the job sheet (`SPEC.md`) has every field, including hours, volume and people |
+| 4 | Sample data | drop a fake or masked file in `inbox/`, then "sort my inbox" | the file is filed under `data/<company>/<workflow>/input/` |
 | 5 | Make it work | "make it a skill", then run it on the sample and fix what is wrong | status in `SPEC.md` is `sample works` |
-| 6 | Show it | "pack summary" | you have a one-page summary |
+| 6 | Show it | "show my progress" | you have a one-page summary |
 
 ## Week 1
 
 | # | Mission | Done when |
 |---|---|---|
 | 7 | Run it on one real cycle | the output was used for real; `SPEC.md` has the time it took |
-| 8 | Add a test from a real mistake | `workflows/<workflow>/evals/` has a case; the correction is saved as a rule |
+| 8 | Add a test case from a real mistake | `workflows/<workflow>/evals/` has a case; the correction is saved as a rule |
 | 9 | Knowledge basics | `knowledge/glossary.md` has at least 10 terms; each company's `facts.md` has systems, owners and a last-checked date |
-| 10 | Map all your other repeated jobs | every repeated job has a `SPEC.md` with at least name, trigger and hours ("suggest skills" helps) |
+| 10 | Map all your other repeated jobs | every repeated job has a job sheet with at least name, what starts it and hours ("suggest skills" helps) |
 
 ## Later
 
-A second workflow, records (open items, decisions), more Slack and Drive sources, schedules. Run "lint my workspace" once a week to keep it tidy.
+A second workflow, records (open items, decisions), more Slack and Drive sources, schedules. Say "tidy my workspace" once a week.

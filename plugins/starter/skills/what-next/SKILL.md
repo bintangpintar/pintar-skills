@@ -12,15 +12,15 @@ Give one next step, never a list of ten. Reply in the user's language.
 
 1. No `AGENTS.md` → "Say: set up my workspace".
 2. Charter in `AGENTS.md` still has `{{` placeholders, or `knowledge/sources.md` has no rows → "Say: onboard me".
-3. No folder in `workflows/` → "Say: onboard me" (or "spec my workflow" if Slack is not connected).
-4. No `SPEC.md` with status `spec` or later → "Say: spec my workflow".
-5. No file under `data/*/*/input/` and none in `workflows/*/sample/` → "Drop a fake or masked sample in inbox/, then say: triage the inbox".
-6. Files waiting in `inbox/` → "Say: triage the inbox".
+3. No folder in `workflows/` → "Say: onboard me" (or "describe my job" if Slack is not connected).
+4. No `SPEC.md` with status `spec` or later → "Say: describe my job".
+5. No file under `data/*/*/input/` and none in `workflows/*/sample/` → "Drop a fake or masked sample in inbox/, then say: sort my inbox".
+6. Files waiting in `inbox/` → "Say: sort my inbox".
 7. No skill in `.claude/skills/` matching a workflow → "Say: make it a skill".
 8. No workflow at `sample works` → "Run your skill on the sample and tell me what is wrong".
-9. No `notes/*pack-summary.md` from today → "Say: pack summary".
-10. Week 1: no `evals/` case → "Add a test from a real mistake"; glossary under 10 terms → "Add terms to knowledge/glossary.md"; fewer SPEC files than repeated jobs in the brief → "Say: suggest skills, or spec my workflow for your next job".
-11. All done → "Say: lint my workspace, then pick your next workflow".
+9. No `notes/*pack-summary.md` from today → "Say: show my progress".
+10. Week 1: no `evals/` case → "Add a test case from a real mistake"; glossary under 10 terms → "Add terms to knowledge/glossary.md"; fewer SPEC files than repeated jobs in the brief → "Say: suggest skills, or describe my job for your next job".
+11. All done → "Say: tidy my workspace, then pick your next job".
 
 ## Answer format
 

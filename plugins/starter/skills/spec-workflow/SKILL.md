@@ -1,6 +1,6 @@
 ---
 name: spec-workflow
-description: "Use when the user says 'spec my workflow', 'put numbers on this job', 'add a workflow', or when a workflow's SPEC.md is missing fields. Interviews the user in short rounds to fill every field of workflows/<name>/SPEC.md, including hours, volume and people, so the job can be automated and measured."
+description: "Use when the user says 'describe my job', 'spec my workflow', 'put numbers on this job', 'add a workflow', or when a workflow's SPEC.md is missing fields. Interviews the user in short rounds to fill every field of workflows/<name>/SPEC.md, including hours, volume and people, so the job can be automated and measured."
 license: MIT
 ---
 
@@ -21,7 +21,7 @@ Fill one workflow's `SPEC.md` completely, with the user's real numbers. Reply in
 4. **Confirm inferred items.** Ask about each "(inferred)" value and remove the mark once confirmed.
 5. **Write `SPEC.md`.** Numbers the user cannot give become "unknown, estimate: ..." with their best guess. Set status to `spec` only when every field in the table has a value or an estimate.
 6. **Update** `index.md` and add one line to `log.md`.
-7. **Close** with: "Next: drop a fake or masked sample in inbox/ and say 'triage the inbox', or say 'make it a skill'."
+7. **Close** with: "Next: drop a fake or masked sample file in the inbox folder and say 'sort my inbox', or say 'make it a skill'."
 
 ## Rules
 
