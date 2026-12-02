@@ -40,16 +40,16 @@ Set up a beginner's workspace in about 10 minutes. Explain each step in one plai
 
 ## Parallel helpers (to save time)
 
-Right after step 1 is answered, launch these with the Agent tool, in the background and on a cheaper, faster model where you can choose one. They only scout and report back; only you talk to the user, and nothing they find is written until the user confirms it. Keep interviewing and building while they run.
+Right after step 1 is answered, launch these two with the Agent tool, in the background and on a cheaper, faster model where you can choose one. They only scout and report back; only you talk to the user, and nothing they find is written until the user confirms it. Keep interviewing and building while they run.
 
 1. **Slack scout:** read the user's own Slack profile and list the 10 channels and group DMs where they were most active in the last 30 days, with a one-line guess per channel. DMs as a count and the other person's role, no names. No message content.
 2. **Drive scout:** search the user's Google Drive and Sheets for recent files that match their main job (titles, links, last modified). No file contents.
-3. **Laptop scout:** list files in the user's Downloads, Documents and Desktop modified in the last 90 days whose names match their main job or companies. Names, sizes and dates only. Never open them. Also report any folder or zip in Downloads that contains a `SIMULATION.md` (a coach's practice pack).
-4. **Practice pack:** the laptop scout also looks in Downloads for a folder or zip containing `SIMULATION.md` (a practice pack from their coach). If it finds one, ask: "I found a practice pack from your coach. Load it now?" On yes, load it with the `start-simulation` steps 1 and 2. If none is found, never mention practice packs.
 
 When they report back:
 - Keep the Slack and Drive lists for `onboard-me`.
-- Show the laptop list and ask which files to bring in. **Copy, never move**: the user's original files stay where they are. Copy approved files into `inbox/`, then suggest "triage the inbox".
+- **Files on the laptop: ask, never scan by default.** Say: "Do you have files for this job on your laptop (exports, spreadsheets, documents)? You can drag them into the `inbox/` folder in the Explorer yourself. Or tell me which folder they are in and I will list the file names there, nothing else." Only if the user names a folder, list file names, sizes and dates in that one folder (never open them), and let them pick. **Copy, never move**: the originals stay where they are. Then suggest "triage the inbox".
+- Never look in any folder outside this workspace unless the user names it.
+- Practice packs from a coach: the user loads them by saying "start the simulation" and giving the path. Do not search for them.
 - Ask which connectors this job really needs. Connect only those: every connected tool costs tokens on every message.
 
 If a connector is missing, the matching helper reports "not connected" and you continue without it.

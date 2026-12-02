@@ -12,7 +12,7 @@ A beginner starter for Claude Code, built from well-known open skills. Pick the 
 
 > Set me up from github.com/bintangpintar/pintar-skills, follow BOOTSTRAP.md
 
-Watch the folders and files appear in the Explorer. Nothing to install: the helpers use PowerShell on Windows and bash on Mac. While you answer a few questions, helpers scout your Slack, Drive and recent files in the background.
+Watch the folders and files appear in the Explorer. Nothing to install: the helpers use PowerShell on Windows and bash on Mac. While you answer a few questions, helpers look through your Slack and Drive in the background (names and titles only). Your laptop files are never scanned unless you ask.
 
 Prefer the plugin? `/plugin marketplace add bintangpintar/pintar-skills`, then `/plugin install starter@pintar-skills`, then say "set up my workspace".
 
