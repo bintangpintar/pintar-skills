@@ -1,8 +1,0 @@
-{
-  "name": "hr",
-  "description": "HR operations: relocation planning, tracker sync with dry runs, and CV screening.",
-  "version": "0.1.0",
-  "author": {
-    "name": "Pi Labs"
-  }
-}

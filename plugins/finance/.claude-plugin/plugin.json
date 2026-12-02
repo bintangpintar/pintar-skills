@@ -1,8 +1,0 @@
-{
-  "name": "finance",
-  "description": "Month-end reconciliation and tax equalisation for Indonesian finance teams.",
-  "version": "0.1.0",
-  "author": {
-    "name": "Pi Labs"
-  }
-}
